@@ -93,3 +93,8 @@ const styles = StyleSheet.create({
     color: '#09080e',
   },
 });
+
+
+
+
+// Me tirem daqui, por favor!
